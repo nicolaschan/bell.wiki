@@ -1,4 +1,3 @@
-## Installation
 Bell is a fairly standard [Node.js](https://nodejs.org) application. We use [travis-ci](https://travis-ci.org/nicolaschan/bell) to make sure our code builds and tests correctly.
 
 1. Make sure you have the latest version of both `node` and `npm` installed.
