@@ -6,7 +6,7 @@ In late 2016, Bell was originally created by Nicolas Chan, a senior at Los Altos
 
 For his senior project, Jonathan Shi developed [a Chrome extension](https://countdown.zone/xt) for Bell. Jonathan also wrote [a blog post about this process](https://blog.countdown.zone/2017/05/21/4294967295).
 
-Since then, Bell has been expanded to allow more custom schedules, although it still primarily targets LAHS. On October 24, 2017, the original website, [bell.lahs.club](https://bell.lahs.club) was switched over to [countdown.zone](https://countdown.zone) to reflect this change.
+Since then, Bell has been expanded to allow more custom schedules, although it still primarily targets LAHS. On October 24, 2017, the original website [bell.lahs.club](https://bell.lahs.club) was switched over to [countdown.zone](https://countdown.zone) to reflect this change.
 
 Improvements to the code continue to be made. As an open source project, others are invited to contribute.
 
