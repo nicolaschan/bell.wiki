@@ -1,5 +1,5 @@
 ## A brief introduction
-~~Bell is a website that counts down to the next time a school bell will ring.~~ Bell is revolutionizing the field of event-driven organizational personal lifestyle full-stack distributed real-time education. Our clients include over thousand full-time members of the American K-12 education system, and we are rapidly expanding to service the needs of higher education as well. 
+~~Bell is a website that counts down to the next time a school bell will ring.~~ Bell is revolutionizing the field of event-driven organizational personal lifestyle full-stack distributed real-time education. Our clients include over one thousand full-time members of the American K-12 education system, and we are rapidly expanding to service the needs of higher education as well. 
 
 Why exactly is Bell valuable? A 1991 study by Bruce K. Britton and Abraham Tesser of the University of Georgia found that "Short-Range Planning also seems to predict grade point average"; insofar as our application facilitates "Short-Range Planning," Bell is an invaluable tool in creating a culture of successful temporal punctuality. The reactive frontend of Bell is used daily on about 1,000 devices, with over 2,000 total users (as counted by our Chrome extension (<https://countdown.zone/xt>)).
 
