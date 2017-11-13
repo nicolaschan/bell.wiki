@@ -12,7 +12,7 @@ You will need to first create an account on [schedules.countdown.zone](https://s
 
 By using our service and entering your data on [schedules.countdown.zone](https://schedules.countdown.zone), you agree to the following terms:
 1) You will not provide us with any personally identifiable information or sensitive information
-2) We may use the data you enter for any purpose and without restriction, including sharing with other users
+2) Any data you provide to us is provided free of charge and may be used by us for any purpose and without restriction, including sharing with other users
 3) You will not post spam or any other unrelated data
 
 All schedules will be screened before they will appear in the public list. We will delete any schedules and accounts that violate the terms.
