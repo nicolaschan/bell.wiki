@@ -1,4 +1,3 @@
-# Adding Other Schools
 _Note: This refers to a future version of countdown.zone that is not yet implemented. When this feature is implemented, this message will be removed._
 
 If your school is not a default option, you can still set up [countdown.zone](https://countdown.zone) to work with your school! You can either subscribe to a schedule maintained by another person or control your own schedule for others at your school to use. 
