@@ -1,3 +1,45 @@
+# Configuring the web server
+Web server configuration is done with `config.json` in the top level of the project. `port` is the port the web server will listen on. If you disable postgres, it will default to using sqlite3 to record hits.
+```json
+{
+    "port": 8080,
+    "server name": "bell-0",
+    "postgres": {
+        "enabled": true,
+        "user": "postgres",
+        "host": "localhost",
+        "database": "bell",
+        "password": "pass",
+        "port": 5432
+    }
+}
+```
+
+# Setting message
+In the top right of the page, a message is shown. This message can be set according to user agent as parsed by [ua-parser-js](https://www.npmjs.com/package/ua-parser-js). The client will download this message JSON and use the first message that satisfies its user agent.
+
+Here is an example that displays a message to install the Chrome extension only if the browser is Chrome:
+```json
+[{
+  "agent": {
+    "browser": {
+      "name": "Chrome"
+    }
+  },
+  "message": {
+    "enabled": true,
+    "text": "Install the Chrome Extension",
+    "href": "https://countdown.zone/xt"
+  }
+}, {
+  "message": {
+    "enabled": false
+  }
+}]
+```
+
+# Setting school schedules and calendars
+
 The `data` directory stores all of the data about the schedules/calendar for each school. Within the `data` directory, there are directories named with the short names of each school. Each school must contain a `source.json`. If the schedules are set locally, the school must also include `calendar.txt`, `correction.txt`, `meta.json`, and `schedules.txt`.
 
 Modifications to these files can be made during run time. Clients will check in periodically and receive the updated information.
