@@ -91,7 +91,7 @@ Fri normal
 Sat weekend
 ```
 
-The numbers that begin each line correspond to the days of the week. The schedule short names are listed after the number.
+The numbers that begin each line correspond to the days of the week. The schedule short names are listed after the day name.
 
 The next section of `calendars.txt` is the section for specifying exceptions to the weekly schedule.
 
