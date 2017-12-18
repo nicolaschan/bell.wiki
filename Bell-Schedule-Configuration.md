@@ -16,7 +16,7 @@ Web server configuration is done with `config.json` in the top level of the proj
 ```
 
 # Setting message
-In the top right of the page, a message is shown. This message can be set according to user agent as parsed by [ua-parser-js](https://www.npmjs.com/package/ua-parser-js). The client will download this message JSON and use the first message that satisfies its user agent.
+In the top right of the page, a message is shown. This is controlled by `data/message.json`. This message can be set according to user agent as parsed by [ua-parser-js](https://www.npmjs.com/package/ua-parser-js). The client will download this message JSON and use the first message that satisfies its user agent.
 
 Here is an example that displays a message to install the Chrome extension only if the browser is Chrome:
 ```json
