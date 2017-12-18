@@ -54,7 +54,7 @@ Unfortunately, the server time and school's clock are not always excatly the sam
 
 `correction.txt` contains a single number which is the number of milliseconds adjustment to match the school clock. If the server time is behind the school time, you should enter a positive adjustment. If the server time is ahead of the school time, you should enter a negative adjustment. In other words, if the school bell rings after the website expects, you should increase the adjustment. If the school bell rings before the website expects, you should reduce the adjustment.
 
-# schedules.txt
+## schedules.txt
 Before the weekly schedule can be created, we need to fill in the relevant schedules in `schedules.txt`. This file contains all of the times of each period for each schedule type. For example, a normal schedule might include all periods while an even block schedule would only include the even periods, and would have different start and end times for each.
 
 Here is an example of how you would enter in a schedule:
