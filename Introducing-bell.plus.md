@@ -3,7 +3,7 @@
 ## Transitioning to the new domain
 Since we've changed the domain, there are a few things you'll have to do:
 - **You may need to re-enter any theme settings or custom periods/schedules**. We apologize for any inconvenience and this should not need to be done again in the future.
-- **[Chrome extension](https://bell.plus/xt) users will need to update the extension**. This can be done by visiting [chrome://extensions](chrome://extensions), enable "Developer Mode" (top right corner), and then click "Update" (top menu bar).
+- **[Chrome extension](https://bell.plus/xt) users will need to update the extension**. If the extension was automatically updated, you'll need to grant it permissions for [bell.plus](https://bell.plus) by clicking the Chrome menu in the top right. You can also manually update by visiting [chrome://extensions](chrome://extensions), enable "Developer Mode" (top right corner), and then click "Update" (top menu bar).
 
 We apologize for any inconvenience. We don't plan on changing the domain again, so you shouldn't need to do any of these things again.
 
