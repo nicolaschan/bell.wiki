@@ -9,7 +9,7 @@ We apologize for any inconvenience. We don't plan on changing the domain again, 
 
 ## Improvements
 While we have chosen to keep the design the same for the most part, there are a few minor changes in this new release:
-- School names now show up in the URL (for example, [bell.plus/lahs](https://bell.plus/lahs) for LAHS. This makes it easier to link to a specific school bell countdown.
+- School names now show up in the URL (for example, [bell.plus/lahs](https://bell.plus/lahs) for LAHS). This makes it easier to link to a specific school bell countdown.
 - Better mobile support (especially for iOS). Try "Add to Homescreen" from the mobile browser to save Bell as an app on your phone's homescreen.
 - Loading time optimizations. The smaller code footprint means it should load faster.
 
