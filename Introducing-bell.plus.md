@@ -19,6 +19,7 @@ If you have any feedback, we're happy to hear it!
 - [School request form](https://docs.google.com/forms/d/e/1FAIpQLSdIXiqnkRQELvSlPJU71q-UXdbN42kbwEtROWTxyp1wNiUcQg/viewform)
 
 ## Thanks
-The schedules for LAHS are maintained by the [LAHS Hack Club](https://lahs.club).
-
-As an open source project, the developers volunteer their time to improve the website. We also personally cover the costs of hosting and domain registration. All we hope is that this is something that is useful for students and teachers.
+- The schedules for LAHS are maintained by the [LAHS Hack Club](https://lahs.club).
+- Bell is primarily developed by LAHS alumni [nicolaschan](https://github.com/nicolaschan) and [noloerino](https://github.com/noloerino).
+- The Chrome Extension was originally developed by [noloerino](https://github.com/noloerino) as part of his senior project.
+- As an open source project, the developers volunteer their time to improve the website. We also personally cover the costs of hosting and domain registration. All we hope is that this is something that is useful for students and teachers.
