@@ -3,7 +3,7 @@
 ## Transitioning to the new domain
 Since we've changed the domain, there are a few things you'll have to do:
 - **You may need to re-enter any theme settings or custom periods/schedules**. We apologize for any inconvenience and this should not need to be done again in the future.
-- **Chrome extension users will need to update the extension**. This can be done by visiting [chrome://extensions](chrome://extensions), enable "Developer Mode" (top right corner), and then click "Update" (top menu bar).
+- **[Chrome extension](https://bell.plus/xt) users will need to update the extension**. This can be done by visiting [chrome://extensions](chrome://extensions), enable "Developer Mode" (top right corner), and then click "Update" (top menu bar).
 
 We apologize for any inconvenience. We don't plan on changing the domain again, so you shouldn't need to do any of these things again.
 
@@ -21,5 +21,5 @@ If you have any feedback, we're happy to hear it!
 ## Thanks
 - The schedules for LAHS are maintained by the [LAHS Hack Club](https://lahs.club).
 - Bell is primarily developed by LAHS alumni [nicolaschan](https://github.com/nicolaschan) and [noloerino](https://github.com/noloerino).
-- The Chrome Extension was originally developed by [noloerino](https://github.com/noloerino) as part of his senior project.
+- The [Chrome Extension](https://bell.plus/xt) was originally developed by [noloerino](https://github.com/noloerino) as part of his senior project.
 - As an open source project, the developers volunteer their time to improve the website. We also personally cover the costs of hosting and domain registration. All we hope is that this is something that is useful for students and teachers.
